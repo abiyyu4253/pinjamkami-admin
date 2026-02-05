@@ -1,0 +1,52 @@
+
+:root{
+  --green:#22c55e;
+  --page:#eef2f7;
+  --card:#ffffff;
+  --brd:#e6ebf2;
+  --sidebar-bg: linear-gradient(180deg,#2b2f33 0%, #212427 100%);
+}
+html,body{ background: var(--page) !important; color:#213244; }
+.main-header.navbar, .navbar, .content-header, .content-wrapper{
+  background:transparent!important; background-image:none!important;
+  box-shadow:none!important; border:0!important;
+}
+.content-header{display:none;}
+.main-footer{background:transparent!important;border:0!important;box-shadow:none!important;color:#667085!important}
+
+.main-sidebar{background:transparent}
+.main-sidebar .brand-link{background:var(--sidebar-bg); color:#e5e7eb}
+.main-sidebar .sidebar{background:var(--sidebar-bg)}
+.nav-sidebar .nav-link{border-radius:10px}
+.nav-sidebar .nav-link.active{background:var(--green)!important; color:#fff!important; font-weight:700}
+.nav-sidebar .nav-header{color:#94a3b8}
+
+.card.white{
+  background:var(--card);
+  border:1px solid var(--brd);
+  border-radius:16px;
+  box-shadow:0 12px 26px rgba(2,6,23,.08),0 2px 8px rgba(2,6,23,.05);
+}
+.card.white .card-header{border-bottom:1px solid var(--brd); padding:12px 16px}
+.card.white .card-body{padding:16px}
+
+.fab{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid var(--brd);
+  box-shadow:0 10px 24px rgba(2,6,23,.12);z-index:2050}
+
+
+/* === Maximal polish === */
+body{font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Helvetica Neue", sans-serif;}
+.n-card{
+  background:var(--card);border:1px solid var(--brd);border-radius:16px;padding:18px;
+  box-shadow:0 12px 26px rgba(2,6,23,.08),0 2px 8px rgba(2,6,23,.05);
+  text-decoration:none;color:#213244;display:block
+}
+.n-head{display:flex;justify-content:space-between;gap:10px;margin-bottom:10px}
+.n-caption{font-weight:800;color:#6b7280;font-size:13px}
+.n-right{font-weight:700;color:#94a3b8;font-size:13px}
+.n-value{font-weight:900;font-size:26px;line-height:1}
+.n-sub{font-weight:800;font-size:14px;color:#16a34a;margin-top:6px}
+.n-alert{font-weight:800;font-size:14px;color:#f59e0b}
+.legend li{list-style:none;margin:6px 0;display:flex;align-items:center;gap:10px}
+.dot{width:10px;height:10px;border-radius:50%}
